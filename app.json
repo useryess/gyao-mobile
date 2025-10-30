@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "G-YAO",
+    "slug": "gyao-mobile",
+    "scheme": "gyao",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "plugins": [
+      "expo-location"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Nous avons besoin de votre position pour vous trouver un chauffeur."
+      }
+    },
+    "android": {
+      "permissions": ["ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"]
+    }
+  }
+}
